@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #22c55e;
+  --color-brand-green-dark: #166534;
+  --color-brand-bg: #0a0a0a;
+  --color-brand-card: #171717;
+  --color-brand-border: #262626;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-neutral-200 antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-brand-card border border-brand-border rounded-xl overflow-hidden;
+}
+
+.btn-primary {
+  @apply bg-brand-green hover:bg-green-500 text-black font-semibold px-4 py-2 rounded-lg transition-all duration-200 flex items-center gap-2;
+}
+
+.btn-secondary {
+  @apply bg-transparent border border-brand-border hover:border-brand-green/50 text-neutral-400 hover:text-brand-green px-4 py-2 rounded-lg transition-all duration-200 flex items-center gap-2;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-brand-bg;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-neutral-800 rounded-full hover:bg-neutral-700;
+}

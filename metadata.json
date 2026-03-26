@@ -1,0 +1,5 @@
+{
+  "name": "GreenDev Monitor",
+  "description": "A developer tool for monitoring application load and energy consumption to evaluate optimization effects.",
+  "requestFramePermissions": []
+}
